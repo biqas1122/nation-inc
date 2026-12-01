@@ -1,4 +1,4 @@
-# Competitor research — 2026-11-16 04:07 UTC
+# Competitor research — 2026-12-01 20:47 UTC
 
 30 competitor channels · ranked by **multiple** = views ÷ that channel's median (last 12 months, long videos only).
 
@@ -6,98 +6,98 @@
 
 | # | Multiple | Views | Title | Channel |
 |---|---|---|---|---|
-| 1 | 47.89x | 414,953 | [China's Slowdown: Why Slower Growth Changes Everything](https://youtu.be/KNIfF4TsBMY) | EconoPoint |
-| 2 | 28.66x | 2,093,898 | [Russia Changes Global Power Game / India's Big Strategic Advantage- Geopolitics by Ankit Avasthi Sir](https://youtu.be/cunc2QQ_UQc) | Apni Pathshala -Civil Services  |
-| 3 | 27.49x | 2,008,377 | [India’s Foreign Exchange Reserves Problem Solved? Big Impact on Dollar & Economy / Ankit Avasthi Sir](https://youtu.be/tkbKtAB9F1U) | Apni Pathshala -Civil Services  |
-| 4 | 24.94x | 2,128,743 | [Trillions lost as investors question the AI boom / DW News](https://youtu.be/I8LXJeDXeIU) | DW News |
-| 5 | 24.15x | 304,033 | [Ruchir Sharma on AI Bubble Risks, Opportunities in India](https://youtu.be/RGbKbVxM-G0) | Bloomberg Television |
-| 6 | 24.04x | 2,513,119 | [We Sent 18 Squishy Toys To A Lab. Here’s What We Found / Talking Point](https://youtu.be/ggtaJKK-qRE) | CNA Insider |
-| 7 | 21.56x | 271,450 | [Inside Jensen Huang’s Last Hours as Nvidia CEO](https://youtu.be/rAg6G_Are6k) | Bloomberg Television |
-| 8 | 21.54x | 1,573,240 | [US, UK, Japan & Europe on High Alert! What Is Happening Worldwide? News by Ankit Avasthi Sir](https://youtu.be/xLv4zCToFG4) | Apni Pathshala -Civil Services  |
-| 9 | 20.4x | 9,067,365 | [Which Rich Country Goes Bankrupt First?](https://youtu.be/zhQVjly5Gos) | OBF |
-| 10 | 15.76x | 4,388,875 | [Remaking the Middle East: The U.S., Israel & Iran (updated documentary) / FRONTLINE (PBS)](https://youtu.be/vWaoon6lZM0) | FRONTLINE PBS | Official |
-| 11 | 15.67x | 1,686,064 | [3-Day Bank Strike in India / Will Your Salary, UPI & ATM Be Affected? By Ankit Avasthi Sir।](https://youtu.be/YTN2W1GTCvs) | Ankit Avasthi Insights |
-| 12 | 14.43x | 4,020,838 | [Iraq’s Secret Sex Trade (full documentary) / FRONTLINE + BBC News (Aired 2019)](https://youtu.be/fJEGQQwJmkg) | FRONTLINE PBS | Official |
-| 13 | 14.41x | 1,052,608 | [Europe’s Countdown Begins! Will Britain Split into 4 Parts? UK Crisis Explained by Ankit Avasthi sir](https://youtu.be/SgvhFMfWl58) | Apni Pathshala -Civil Services  |
-| 14 | 13.85x | 3,151,138 | [Trump Just Lost the Midterms... What Comes Next](https://youtu.be/aA04OLyy1wE) | The Invisible Hand |
-| 15 | 13.51x | 987,278 | [Toll Collection to Increase 3X? Big Government Decision Explained by Ankit Avasthi Sir](https://youtu.be/y_VpnPMSNu0) | Apni Pathshala -Civil Services  |
-| 16 | 13.35x | 975,388 | [America’s Massive Debt Problem & Its Impact on India / Latest News by Ankit Avasthi Sir](https://youtu.be/X3N36Hk8Dvo) | Apni Pathshala -Civil Services  |
-| 17 | 13.24x | 114,764 | [India's Economy: Fast Growth, Low Incomes](https://youtu.be/hbKqhwH9-4Q) | EconoPoint |
-| 18 | 13.0x | 1,359,004 | [Doomscrolling & Late Workouts: Why Are These Young People So Tired? / Restless - Part 2/2](https://youtu.be/HOeeSaDRzxc) | CNA Insider |
-| 19 | 12.53x | 915,560 | [Putin’s War Preparation Explained: Russia, America & the 38-Year-Old Treaty / by Ankit Avasthi Sir](https://youtu.be/sJ9SaWAI39c) | Apni Pathshala -Civil Services  |
-| 20 | 12.43x | 5,952,346 | [The Rise and Reckoning of Jensen Huang / The Circuit with Emily Chang](https://youtu.be/JW5s9Md4U2U) | Bloomberg Originals |
-| 21 | 12.14x | 3,383,058 | [2000 Meters to Andriivka (full documentary) / FRONTLINE](https://youtu.be/Nf4Cgy56slU) | FRONTLINE PBS | Official |
-| 22 | 11.71x | 855,153 | [ISRO’s Historic Move! Why the World Is Watching India’s Space Power - News by Ankit Avasthi Sir](https://youtu.be/kplHxQPakZ4) | Apni Pathshala -Civil Services  |
-| 23 | 11.68x | 147,064 | [Nvidia Is Playing Out Like a Greek Tragedy, Says Seaport's Goldberg](https://youtu.be/37FfC-UYrno) | Bloomberg Television |
-| 24 | 11.59x | 988,948 | [Hundreds of young people detained in central Moscow raid / DW News](https://youtu.be/y2beEtGnlPU) | DW News |
-| 25 | 11.31x | 5,415,443 | [Why Is Everyone Leaving New Zealand?](https://youtu.be/zIxTKc67tHU) | Bloomberg Originals |
-| 26 | 11.06x | 807,932 | [New World Map Explained / Trump, UN & India’s Position by Ankit Avasthi Sir](https://youtu.be/3dDWHKYz1As) | Apni Pathshala -Civil Services  |
-| 27 | 10.78x | 1,127,363 | [A South Korean Investor Used Leverage To Try To Retire Early. Was The Risk Worth It? / Money Mind](https://youtu.be/JvsuUf-N6Eo) | CNA Insider |
-| 28 | 10.78x | 787,413 | [What’s Really Happening in Indian Banks? The Hidden Truth by Ankit Avasthi Sir](https://youtu.be/-lJLcfNNN1M) | Apni Pathshala -Civil Services  |
-| 29 | 10.65x | 2,967,747 | [Inside a Maximum Security Prison’s Isolation Unit / Solitary Nation (full documentary) / FRONTLINE](https://youtu.be/t0uOd5i2a5E) | FRONTLINE PBS | Official |
-| 30 | 10.4x | 90,158 | [Greenland's Own Economy: Fishing, Minerals and Independence](https://youtu.be/iIIJ-WFUMDY) | EconoPoint |
-| 31 | 10.35x | 1,113,616 | [TRAI’s Big Move! Jio-Airtel’s Data Recharge Over? Explained By Ankit Avasthi Sir।](https://youtu.be/5dnImlAzipE) | Ankit Avasthi Insights |
-| 32 | 10.34x | 755,560 | [BRICS Makes a Big Move Against the Dollar! India’s Master Plan Explained pby Ankit Avasthi Sir](https://youtu.be/uWVKcGXsUqU) | Apni Pathshala -Civil Services  |
-| 33 | 10.3x | 157,399 | [Pakistan's cheapest electric car launched / Rich Pakistan](https://youtu.be/ZOh3NJFwHJ8) | Rich Pakistan With Abdul Rehman |
-| 34 | 10.27x | 2,336,644 | [If Every Country is having a Debt Crisis... Who's Lending the Money](https://youtu.be/-AU8-Vg6f2M) | The Invisible Hand |
-| 35 | 10.27x | 129,294 | [Jensen Huang Resigns as Nvidia CEO](https://youtu.be/cW_9FeipFxM) | Bloomberg Television |
-| 36 | 10.17x | 868,476 | [Mercedes halts investments in Germany, says may shut down factories / DW News](https://youtu.be/WcvwRwdUsYA) | DW News |
-| 37 | 10.07x | 735,983 | [Supreme Court on SC-ST Reservation: Big Verdict & Future Impact by Ankit Avasthi Sir](https://youtu.be/Iqt4AzOD_hM) | Apni Pathshala -Civil Services  |
-| 38 | 9.73x | 2,212,500 | [How to Destroy an Economic Miracle](https://youtu.be/j4Rmn3VfyVw) | The Invisible Hand |
-| 39 | 9.63x | 703,307 | [The Jewish Influence Explained: Israel, America & Global Power by Ankit Avasthi Sir](https://youtu.be/JBIAWBXX7Xw) | Apni Pathshala -Civil Services  |
-| 40 | 9.44x | 4,519,631 | [How China's 'Perfect' Spy Got Caught / Bloomberg Investigates](https://youtu.be/Ox8HVWjboww) | Bloomberg Originals |
-| 41 | 9.33x | 29,414 | [This Rich Country Visa In 1 Lakh Rupees // No Documents Required // Travel and Visa Services ](https://youtu.be/9bnqnk2fgqs) | Travel and Visa Services |
-| 42 | 9.04x | 660,319 | [Iran’s Secret Entry on the Pentagon shocks America / Trump Faces setback - News by Ankit Avasthi Sir](https://youtu.be/mm9rjSXX0ss) | Apni Pathshala -Civil Services  |
-| 43 | 8.99x | 656,604 | [Why Is iPhone So Expensive in India Even After Being Made Here? Explained by Ankit Avasthi Sir](https://youtu.be/mEM5VSgJUyY) | Apni Pathshala -Civil Services  |
-| 44 | 8.91x | 651,109 | [Anthropic AI’s Dark Secret Exposed! / The Truth Behind the Leaked Information- by Ankit Avasthi Sir ](https://youtu.be/vx7n33mbq_4) | Apni Pathshala -Civil Services  |
-| 45 | 8.86x | 953,290 | [7-Eleven India Exit! Reliance Deal Ends After ₹90 Crore Loss / What Went Wrong?  By Ankit Sir।](https://youtu.be/2-w_T_PV--o) | Ankit Avasthi Insights |
-| 46 | 8.86x | 647,003 | [India’s ₹38,000 Crore Defence Export Boom! Pakistan Lost in the Narrative War? By Ankit Avasthi Sir](https://youtu.be/EgEsDwRURfg) | Apni Pathshala -Civil Services  |
-| 47 | 8.69x | 935,275 | [Afghanistan Opens Road to China / Why Pakistan & India Are Watching Closely By Ankit Avasthi Sir।](https://youtu.be/OTWKVjIOL7o) | Ankit Avasthi Insights |
-| 48 | 8.5x | 2,366,822 | [Pablo Escobar’s Rise & Fall / The Godfather of Cocaine (full documentary) / FRONTLINE (PBS)](https://youtu.be/7yDSoRPnoIs) | FRONTLINE PBS | Official |
-| 49 | 8.46x | 106,475 | [Ukraine Peace Push Turns to NATO and Donbas](https://youtu.be/SisRnTPEABc) | Bloomberg Television |
-| 50 | 8.11x | 2,259,223 | [Trump’s Inner Circle & Use of Military Power / The War Cabinet (full documentary) / FRONTLINE (PBS)](https://youtu.be/5z_9D5G3GmE) | FRONTLINE PBS | Official |
-| 51 | 7.97x | 680,058 | [Salvadoran strike: Is Haiti finally getting the help it desperately needs? / DW News](https://youtu.be/44z51uWTuuU) | DW News |
-| 52 | 7.88x | 2,910,043 | [The Astonishing US Midterm Results Explained](https://youtu.be/epbqMiZM9ZI) | TLDR News Global |
-| 53 | 7.78x | 24,513 | [Visa Free Country for Pakistan // Pakistanis Can Travel without Visa // Travel and Visa Services](https://youtu.be/eS1tCZN_TeU) | Travel and Visa Services |
-| 54 | 7.66x | 654,040 | [Why everyone suddenly needs Turkey for energy / Mapped Out](https://youtu.be/ZpIZAyobk0Q) | DW News |
-| 55 | 7.66x | 559,545 | [Internet Shutdown Alert? US Advisory Sparks Worldwide Concerns / News by Ankit Avasthi Sir](https://youtu.be/vmlzrjdiIy4) | Apni Pathshala -Civil Services  |
-| 56 | 7.64x | 3,657,211 | [Inside Anthropic, the $965 Billion AI Juggernaut / The Circuit](https://youtu.be/v1wZwxY3CMg) | Bloomberg Originals |
-| 57 | 7.6x | 817,615 | [SpaceX Starship Test Flight: Elon Musk's Plan to Reach Moon & Mars / By Ankit Sir](https://youtu.be/nGptwq6hqhI) | Ankit Avasthi Insights |
-| 58 | 7.56x | 813,661 | [22,000 Crore vs ₹6 Crore / What Really Happened to Subhash Chandra? By Ankit Avasthi Sir](https://youtu.be/eDzyGIfUCw4) | Ankit Avasthi Insights |
-| 59 | 7.27x | 2,026,321 | [Before the Great Recession, “The Warning” (full documentary)](https://youtu.be/ZZ25uZtey34) | FRONTLINE PBS | Official |
-| 60 | 6.92x | 590,421 | [Ukraine says US floated trading Donbas for NATO membership / DW News](https://youtu.be/S2J0UTtzhto) | DW News |
+| 1 | 54.03x | 6,541,308 | [The Patients We Fear: Life in a Forensic Psychiatric Hospital / ENDEVR Documentary](https://youtu.be/zVhvfjxyqxY) | ENDEVR |
+| 2 | 53.21x | 1,642,134 | [The Fried Rice Seller Loses Everything to His Wife, Returns from the Abyss to Seek Revenge](https://youtu.be/R1sZbCOZ5vY) | CineDrama |
+| 3 | 49.64x | 1,531,872 | [Her Family Framed Her for Five Years in Prison—She Returned a Billionaire to Bring Them Down](https://youtu.be/AAa9WNHwGTQ) | CineDrama |
+| 4 | 47.75x | 415,032 | [China's Slowdown: Why Slower Growth Changes Everything](https://youtu.be/KNIfF4TsBMY) | EconoPoint |
+| 5 | 47.18x | 1,456,119 | [After Two Female CEOs Splash Him, the War God Blocks Their Car and Saves Both Lives](https://youtu.be/O__eGoFCCj8) | CineDrama |
+| 6 | 46.48x | 1,434,524 | [A Beggar Seeks Guard Work, Then the CEO Mocks Him—He Alone Sends 20 Men to the Hospital](https://youtu.be/UxLGmBAAOk4) | CineDrama |
+| 7 | 46.08x | 1,422,131 | [Time-Traveling Doctor Nearly Drowns, but the Snake God Saves Her and Wants Her as His Bride](https://youtu.be/6Dbckl1yCp0) | CineDrama |
+| 8 | 41.25x | 1,272,876 | [Her Family Abandoned Her—Even a Bakery Refused Her Bread, Until the Wolf God Loved Her](https://youtu.be/zX0FeHM8wsk) | CineDrama |
+| 9 | 40.9x | 1,262,260 | [The Wounded War God Is Mocked While Job Hunting—Then He Unexpectedly Saves a Female CEO](https://youtu.be/Ov3TvB8z0NY) | CineDrama |
+| 10 | 38.21x | 1,179,034 | [Bald Uncle Returns from the Market, Faces the Crow King—and Drops Him with One Punch](https://youtu.be/yf_0obR8vK4) | CineDrama |
+| 11 | 38.12x | 373,172 | [International Summits 2026  / BRICS, G20, G7, SCO, NATO & BIMSTEC /  UPSC 2027 / Drishti IAS English](https://youtu.be/tarmtJaBwQg) | Drishti IAS : English |
+| 12 | 36.6x | 3,380,643 | [We Sent 18 Squishy Toys To A Lab. Here’s What We Found / Talking Point](https://youtu.be/ggtaJKK-qRE) | CNA Insider |
+| 13 | 33.65x | 329,421 | [West Bengal Name Change 2026 / Paschim Banga / Article 3 / UPSC / Drishti IAS English](https://youtu.be/YL2IjCaWRVw) | Drishti IAS : English |
+| 14 | 33.21x | 4,020,547 | [The Ultra-Rich Kingdom the World Doesn't Understand / Inside Qatar / ENDEVR Documentary](https://youtu.be/5Q-I_7MQKJs) | ENDEVR |
+| 15 | 30.64x | 2,636,458 | [Russia Changes Global Power Game / India's Big Strategic Advantage- Geopolitics by Ankit Avasthi Sir](https://youtu.be/cunc2QQ_UQc) | Apni Pathshala -Civil Services  |
+| 16 | 28.46x | 3,444,950 | [The Strangest Dictatorship You've Never Heard Of / Inside Turkmenistan / ENDEVR Documentary](https://youtu.be/69PjXvbczAk) | ENDEVR |
+| 17 | 27.06x | 835,177 | [The Old Billionaire Returns to the Past, Trading Discarded Crayfish to Redeem His Family](https://youtu.be/0SDoWvj1IIU) | CineDrama |
+| 18 | 24.76x | 763,953 | [A War Goddess Buys a Beggar for 10,000 Gold Coins—Only to Learn He Is a Prince of the Immortal Clan](https://youtu.be/a3SxEqTW22o) | CineDrama |
+| 19 | 24.24x | 9,419,837 | [Which Rich Country Goes Bankrupt First?](https://youtu.be/zhQVjly5Gos) | OBF |
+| 20 | 23.35x | 2,009,126 | [India’s Foreign Exchange Reserves Problem Solved? Big Impact on Dollar & Economy / Ankit Avasthi Sir](https://youtu.be/tkbKtAB9F1U) | Apni Pathshala -Civil Services  |
+| 21 | 23.08x | 1,985,823 | [Gold Prices Under Pressure! How Much More Can the Market Fall? Analysis By Ankit Avasthi Sir ](https://youtu.be/iLaH8r5ymfs) | Apni Pathshala -Civil Services  |
+| 22 | 21.91x | 676,019 | [The War God Returns, Undresses at a CEO’s Company—She Cries, Recognizing Her Younger Brother](https://youtu.be/R6JAHdg1px4) | CineDrama |
+| 23 | 21.58x | 665,840 | [An Injured Football Superstar Is Betrayed, Reborn and Plans Revenge to Fix His Mistakes](https://youtu.be/6n95YCEuWIs) | CineDrama |
+| 24 | 21.43x | 2,594,733 | [A Life of Rules: Inside Ultra-Orthodox Jewish Communities / ENDEVR Documentary](https://youtu.be/VbJLiwLFlGQ) | ENDEVR |
+| 25 | 19.91x | 614,458 | [Female CEO Dates Over 1,000 Men, All Deceive Her—Then She Chooses to Marry a Beggar](https://youtu.be/zkG0uLSs-H4) | CineDrama |
+| 26 | 19.87x | 613,084 | [He Becomes a Beggar With Two Young Wives, Then a Point System Makes Him a Billionaire](https://youtu.be/7we0ZLnT994) | CineDrama |
+| 27 | 19.57x | 603,832 | [She Boards the Wrong Train to Hell, Gains a System, and Conquers the Cruel Demon King](https://youtu.be/5qNxMQCU0QI) | CineDrama |
+| 28 | 19.5x | 1,800,927 | [Doomscrolling & Late Workouts: Why Are These Young People So Tired? / Restless - Part 2/2](https://youtu.be/HOeeSaDRzxc) | CNA Insider |
+| 29 | 18.99x | 586,068 | [The Man Everyone Scorns as Useless Uses Discarded Items to Summon an Unmatched War God](https://youtu.be/2t0yIPn1Edg) | CineDrama |
+| 30 | 18.34x | 1,578,015 | [US, UK, Japan & Europe on High Alert! What Is Happening Worldwide? News by Ankit Avasthi Sir](https://youtu.be/xLv4zCToFG4) | Apni Pathshala -Civil Services  |
+| 31 | 16.51x | 2,620,193 | [AI out of control? - Why Artificial Intelligence experts are sounding the alarm / DW Documentary](https://youtu.be/2I4qMBiK6hg) | DW Documentary |
+| 32 | 16.46x | 1,416,005 | [PM Modi's Statement on Gold Prices Explained / Why Is Gold Falling in India? By Ankit Avasthi Sir ](https://youtu.be/Geyg76IZi1Y) | Apni Pathshala -Civil Services  |
+| 33 | 16.1x | 4,210,993 | [Why We're Suddenly Being Told to Stockpile](https://youtu.be/nrXNWn3BLK8) | The Invisible Hand |
+| 34 | 15.79x | 1,911,259 | [Family of Fear: How the Kims Hold a Nation Hostage / ENDEVR Documentary](https://youtu.be/Xk57hIpHqrg) | ENDEVR |
+| 35 | 15.39x | 1,863,333 | [The North Koreans We Never See: Everyday Life in the World's Strangest Country / ENDEVR Documentary](https://youtu.be/uat3DCGW2SQ) | ENDEVR |
+| 36 | 15.3x | 4,464,123 | [Remaking the Middle East: The U.S., Israel & Iran (updated documentary) / FRONTLINE (PBS)](https://youtu.be/vWaoon6lZM0) | FRONTLINE PBS | Official |
+| 37 | 14.85x | 1,277,348 | [How US Inflation Can Benefit India / Trump Trade & Economic Strategy Explained by Ankit Avasthi Sir](https://youtu.be/kaC8G8EWcgU) | Apni Pathshala -Civil Services  |
+| 38 | 14.47x | 2,295,915 | [North Korea's alliance with China and Russia / DW Documentary](https://youtu.be/cQmVOxGwg3g) | DW Documentary |
+| 39 | 14.31x | 2,271,429 | [North Korea - Propaganda and the next generation / DW Documentary](https://youtu.be/Vn80aXWj0O0) | DW Documentary |
+| 40 | 14.27x | 188,236 | [The Battle Between China's Huawei and the US Government in 10 Minutes](https://youtu.be/gUtJFBOOfPs) | Bloomberg Television |
+| 41 | 14.26x | 1,226,542 | [How India’s Masterstroke Hit Bangladesh’s Textile Industry /Strategy Explained by Ankit Avasthi Sir ](https://youtu.be/s8JXBnMfCxs) | Apni Pathshala -Civil Services  |
+| 42 | 14.02x | 4,090,174 | [Iraq’s Secret Sex Trade (full documentary) / FRONTLINE + BBC News (Aired 2019)](https://youtu.be/fJEGQQwJmkg) | FRONTLINE PBS | Official |
+| 43 | 13.8x | 425,973 | [A Beggar Picks a Weak Panda as His Partner—Despised, They Gain a Revenge-Rewind System](https://youtu.be/GrVphTXA2KE) | CineDrama |
+| 44 | 13.69x | 1,656,802 | [A Life Without Money / Bruderhof: Inside an Ultra-Conservative Community / ENDEVR Documentary](https://youtu.be/pzcHGwFYpgQ) | ENDEVR |
+| 45 | 13.61x | 133,280 | [How to Read NCERTs for UPSC 2028?  / NCERT Booklist / UPSC/ Drishti IAS English](https://youtu.be/8pKi-lBXBjY) | Drishti IAS : English |
+| 46 | 13.6x | 419,665 | [Forced to Marry a Disabled Man, She Finds He Is an Underworld Boss Who Helps Her Take Revenge](https://youtu.be/tjge2IGW16Q) | CineDrama |
+| 47 | 13.58x | 419,082 | [Her Family Sold Her for Almost Nothing—Then the Wolf King Took Her Home as His Bride](https://youtu.be/K3VXi60ssZc) | CineDrama |
+| 48 | 13.21x | 114,852 | [India's Economy: Fast Growth, Low Incomes](https://youtu.be/hbKqhwH9-4Q) | EconoPoint |
+| 49 | 12.97x | 400,138 | [A Beggar Descends the Mountain in Search of a Wife, Saves a CEO, and Gets Her Proposal](https://youtu.be/OZljdcIgbPo) | CineDrama |
+| 50 | 12.75x | 1,543,754 | [The World's Most Feared Intelligence Agency / Mossad: The Secret History / ENDEVR Documentary](https://youtu.be/SraHQdy7N9o) | ENDEVR |
+| 51 | 12.65x | 390,330 | [The Beggar Cast Out of His Home Awakens X-Ray Vision and Changes His Life Overnight](https://youtu.be/lwRNk6cFhSY) | CineDrama |
+| 52 | 12.56x | 122,978 | [Frontier Nagaland Territorial Authority Bill 2026 / FNTA Explained /  UPSC / Drishti IAS English](https://youtu.be/srmCZm7wNJg) | Drishti IAS : English |
+| 53 | 12.47x | 6,604,620 | [The Rise and Reckoning of Jensen Huang / The Circuit with Emily Chang](https://youtu.be/JW5s9Md4U2U) | Bloomberg Originals |
+| 54 | 12.44x | 1,973,743 | [The housing crisis in Los Angeles - Between homelessness and luxury real estate / DW Documentary](https://youtu.be/T4SfWJvHAKY) | DW Documentary |
+| 55 | 12.44x | 1,506,016 | [100 Days, 1 Million Dead: How Rwanda Became the Fastest Genocide in History / ENDEVR Documentary](https://youtu.be/u_UGb199e84) | ENDEVR |
+| 56 | 12.26x | 378,282 | [A Beggar Is Cast Out, Then a Summoning System Makes Him a Billionaire with 10,000 Commandos](https://youtu.be/Lh3pK8SCuEA) | CineDrama |
+| 57 | 12.24x | 1,052,861 | [Europe’s Countdown Begins! Will Britain Split into 4 Parts? UK Crisis Explained by Ankit Avasthi sir](https://youtu.be/SgvhFMfWl58) | Apni Pathshala -Civil Services  |
+| 58 | 12.2x | 119,486 | [Supreme Court Bench  / CM Vijay's Big Demand & Article 130 Explained / UPSC / Drishti IAS English](https://youtu.be/FW9AfFW-XFY) | Drishti IAS : English |
+| 59 | 12.09x | 3,161,537 | [Trump Just Lost the Midterms... What Comes Next](https://youtu.be/aA04OLyy1wE) | The Invisible Hand |
+| 60 | 11.91x | 1,890,325 | [No future in Germany? Why skilled Polish workers are going home / DW Documentary](https://youtu.be/7eu4CU3IxU4) | DW Documentary |
 
 ## Competitors
 
 | Channel | Subscribers | Median views | Long videos (12m) |
 |---|---|---|---|
-| [Economics Explained](https://www.youtube.com/channel/UCZ4AMrDcNrfy3X6nsU8-rPg) | 2,890,000 | 574,116 | 47 |
-| [Bloomberg Originals](https://www.youtube.com/channel/UCUMZ7gohGI9HcU9VNsr2FJQ) | 5,230,000 | 478,714 | 99 |
-| [Think School](https://www.youtube.com/channel/UCKZozRVHRYsYHGEyNKuhhdA) | 6,620,000 | 862,423 | 86 |
-| [CNA Insider](https://www.youtube.com/channel/UC_Lnb8ZHqqgLbp-7hltuT9w) | 2,720,000 | 104,537 | 96 |
-| [Abhi and Niyu](https://www.youtube.com/channel/UCsDTy8jvHcwMvSZf_JGi-FA) | 6,660,000 | 800,881 | 75 |
-| [FRONTLINE PBS | Official](https://www.youtube.com/channel/UC3ScyryU9Oy9Wse3a8OAmYQ) | 4,880,000 | 278,567 | 76 |
-| [TLDR News Global](https://www.youtube.com/channel/UC-uhvujip5deVcEtLxnW8qg) | 1,200,000 | 369,182 | 200 |
-| [Apni Pathshala -Civil Services ](https://www.youtube.com/channel/UCiVwphwkwQINIEhghW0BvAg) | 1,060,000 | 73,052 | 197 |
-| [OBF](https://www.youtube.com/channel/UCK1XzxcKXB_v_dcw_tflC1A) | 744,000 | 444,516 | 29 |
-| [DW News](https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg) | 6,500,000 | 85,360 | 83 |
-| [CaspianReport](https://www.youtube.com/channel/UCwnKziETDbHJtx78nIkfYug) | 1,850,000 | 319,269 | 33 |
-| [EconoPoint](https://www.youtube.com/channel/UCPTEa7pkX4xvfDakXDRMwkw) | 36,700 | 8,665 | 65 |
-| [RealLifeLore](https://www.youtube.com/channel/UCP5tjEmvPItGyLhmjdwP7Ww) | 7,930,000 | 1,072,522 | 39 |
-| [Wendover Productions](https://www.youtube.com/channel/UC9RM-iSvTu1uPJb8X5yp3EQ) | 4,920,000 | 1,059,544 | 26 |
-| [Asian Boss](https://www.youtube.com/channel/UC2-_WWPT_124iN6jiym4fOw) | 4,180,000 | 744,735 | 31 |
-| [PolyMatter](https://www.youtube.com/channel/UCgNg3vwj3xt7QOrcIDaHdFg) | 1,930,000 | 162,038 | 12 |
-| [VisualEconomik](https://www.youtube.com/channel/UC5HdVtarytnZi4eLogHAfoQ) | 904,000 | 223,251 | 148 |
-| [The Invisible Hand](https://www.youtube.com/channel/UCW-B3YqxljqVGYChJS0FjxQ) | 320,000 | 227,443 | 36 |
-| [Graham Stephan](https://www.youtube.com/channel/UCV6KDgJskWaEckne5aPA0aQ) | 5,180,000 | 438,791 | 36 |
-| [Andrei Jikh](https://www.youtube.com/channel/UCGy7SkBjcIAgTiwkXEtPnYg) | 3,420,000 | 1,478,283 | 16 |
-| [Ankit Avasthi Insights](https://www.youtube.com/channel/UCiQ0KBzesZbuXGpBt8493RQ) | 1,020,000 | 107,629 | 198 |
-| [Mark Tilbury Economics](https://www.youtube.com/channel/UCNIoLiHvnuKTKoJuLQUS--A) | 607,000 | 239,762 | 17 |
-| [Places](https://www.youtube.com/channel/UCIPT_mWxS6QU6KJxLa_aZTA) | 456,000 | 306,899 | 116 |
-| [Rich Pakistan With Abdul Rehman](https://www.youtube.com/channel/UCL8iBXBFy7WjO_k7Hyr4Nmw) | 323,000 | 15,284 | 136 |
-| [Travel and Visa Services](https://www.youtube.com/channel/UCDDlETiTHyCNZkYCtEBtgCA) | 148,000 | 3,151 | 68 |
-| [Ankit Inspires India](https://www.youtube.com/channel/UC2Nwwobsd0ctkzVieXZvyQA) | 6,040,000 | 1,402,244 | 104 |
-| [bald and bankrupt](https://www.youtube.com/channel/UCxDZs_ltFFvn0FDHT6kmoXA) | 4,550,000 | 2,075,281 | 11 |
-| [World Affairs by Unacademy](https://www.youtube.com/channel/UCCJsQKOKArvDksacfT2ryQw) | 4,220,000 | 298,122 | 190 |
-| [Bloomberg Television](https://www.youtube.com/channel/UCIALMKvObZNtJ6AmdCLP7Lg) | 3,350,000 | 12,588 | 119 |
-| [Amit Sengupta](https://www.youtube.com/channel/UCYCVm1aN33HYdLs66DHw_ow) | 2,150,000 | 60,324 | 34 |
+| [Economics Explained](https://www.youtube.com/channel/UCZ4AMrDcNrfy3X6nsU8-rPg) | 2,900,000 | 577,354 | 49 |
+| [Bloomberg Originals](https://www.youtube.com/channel/UCUMZ7gohGI9HcU9VNsr2FJQ) | 5,240,000 | 529,535 | 93 |
+| [Think School](https://www.youtube.com/channel/UCKZozRVHRYsYHGEyNKuhhdA) | 6,640,000 | 887,501 | 86 |
+| [CNA Insider](https://www.youtube.com/channel/UC_Lnb8ZHqqgLbp-7hltuT9w) | 2,720,000 | 92,361 | 96 |
+| [Apni Pathshala -Civil Services ](https://www.youtube.com/channel/UCiVwphwkwQINIEhghW0BvAg) | 1,070,000 | 86,041 | 197 |
+| [Abhi and Niyu](https://www.youtube.com/channel/UCsDTy8jvHcwMvSZf_JGi-FA) | 6,650,000 | 789,660 | 77 |
+| [DW News](https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg) | 6,520,000 | 71,495 | 88 |
+| [CaspianReport](https://www.youtube.com/channel/UCwnKziETDbHJtx78nIkfYug) | 1,850,000 | 322,805 | 34 |
+| [TLDR News Global](https://www.youtube.com/channel/UC-uhvujip5deVcEtLxnW8qg) | 1,200,000 | 379,470 | 200 |
+| [RealLifeLore](https://www.youtube.com/channel/UCP5tjEmvPItGyLhmjdwP7Ww) | 7,930,000 | 1,260,052 | 38 |
+| [FRONTLINE PBS | Official](https://www.youtube.com/channel/UC3ScyryU9Oy9Wse3a8OAmYQ) | 4,920,000 | 291,834 | 76 |
+| [Wendover Productions](https://www.youtube.com/channel/UC9RM-iSvTu1uPJb8X5yp3EQ) | 4,920,000 | 1,063,711 | 27 |
+| [Asian Boss](https://www.youtube.com/channel/UC2-_WWPT_124iN6jiym4fOw) | 4,180,000 | 727,626 | 31 |
+| [PolyMatter](https://www.youtube.com/channel/UCgNg3vwj3xt7QOrcIDaHdFg) | 1,930,000 | 163,727 | 11 |
+| [VisualEconomik](https://www.youtube.com/channel/UC5HdVtarytnZi4eLogHAfoQ) | 906,000 | 227,044 | 149 |
+| [EconoPoint](https://www.youtube.com/channel/UCPTEa7pkX4xvfDakXDRMwkw) | 36,700 | 8,692 | 65 |
+| [Graham Stephan](https://www.youtube.com/channel/UCV6KDgJskWaEckne5aPA0aQ) | 5,180,000 | 454,562 | 37 |
+| [Drishti IAS : English](https://www.youtube.com/channel/UCafpueX9hFLls24ed6UddEQ) | 3,720,000 | 9,790 | 160 |
+| [Andrei Jikh](https://www.youtube.com/channel/UCGy7SkBjcIAgTiwkXEtPnYg) | 3,430,000 | 1,441,249 | 14 |
+| [CineDrama](https://www.youtube.com/channel/UC-cVx1kVHhiJss5EZdwawPA) | 1,040,000 | 30,860 | 200 |
+| [OBF](https://www.youtube.com/channel/UCK1XzxcKXB_v_dcw_tflC1A) | 749,000 | 388,569 | 31 |
+| [Mark Tilbury Economics](https://www.youtube.com/channel/UCNIoLiHvnuKTKoJuLQUS--A) | 612,000 | 426,588 | 16 |
+| [The Invisible Hand](https://www.youtube.com/channel/UCW-B3YqxljqVGYChJS0FjxQ) | 332,000 | 261,547 | 35 |
+| [Rich Pakistan With Abdul Rehman](https://www.youtube.com/channel/UCL8iBXBFy7WjO_k7Hyr4Nmw) | 323,000 | 15,339 | 136 |
+| [DW Documentary](https://www.youtube.com/channel/UCW39zufHfsuGgpLviKh297Q) | 6,540,000 | 158,675 | 126 |
+| [Ankit Inspires India](https://www.youtube.com/channel/UC2Nwwobsd0ctkzVieXZvyQA) | 6,050,000 | 1,510,926 | 106 |
+| [World Affairs by Unacademy](https://www.youtube.com/channel/UCCJsQKOKArvDksacfT2ryQw) | 4,220,000 | 287,408 | 186 |
+| [Bloomberg Television](https://www.youtube.com/channel/UCIALMKvObZNtJ6AmdCLP7Lg) | 3,360,000 | 13,189 | 111 |
+| [Amit Sengupta](https://www.youtube.com/channel/UCYCVm1aN33HYdLs66DHw_ow) | 2,150,000 | 67,144 | 34 |
+| [ENDEVR](https://www.youtube.com/channel/UCuw0GgMlZlAsWvpI8PgCN8g) | 1,520,000 | 121,065 | 109 |
